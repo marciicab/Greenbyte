@@ -1,0 +1,44 @@
+[
+  {
+    "cliente": "Laura",
+    "menu": "Vegano",
+    "precio": 12.5,
+    "extras": ["aguacate", "hummus"],
+    "pagado": true
+  },
+  {
+    "cliente": "Mario",
+    "menu": "Fitness",
+    "precio": 14.95,
+    "extras": ["proteina extra"],
+    "pagado": false
+  },
+  {
+    "cliente": "Sonia",
+    "menu": "Infantil",
+    "precio": 9,
+    "extras": ["zumo", "fruta"],
+    "pagado": true
+  },
+  {
+    "cliente": "Daniel",
+    "menu": "Mediterraneo",
+    "precio": 13.75,
+    "extras": ["pan integral", "aceite de oliva"],
+    "pagado": false
+  },
+  {
+    "cliente": "Nadia",
+    "menu": "Bowl Proteico",
+    "precio": 15.5,
+    "extras": ["quinoa", "edamame", "salsa yogur"],
+    "pagado": true
+  },
+  {
+    "cliente": "Hugo",
+    "menu": "Detox",
+    "precio": 11.25,
+    "extras": ["smoothie verde"],
+    "pagado": false
+  }
+]

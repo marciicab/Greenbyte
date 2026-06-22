@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenByte | Pedidos del día</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="encabezado__contenido">
+ <p class="marca">GreenByte</p>
+  <h1>Panel de pedidos del día</h1>
+ </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="resumen" aria-label="Resumen de pedidos">
+   <article>
+    <span>Total pedidos</span>
+    <strong id="totalPedidos">0</strong>
+  </article>
+ <article>
+   <span>Importe recaudado</span>
+       <strong id="importeTotal">0,00 EUR</strong>
+      </article>
+    </section>
+
+    <section>
+      
+      <h2>Pedidos</h2>
+      <div id="contenedorPedidos" class="grid-pedidos"></div>
+    </section>
+</main>
+</body>
+</html>
